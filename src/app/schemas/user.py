@@ -37,6 +37,7 @@ class UserCreate(UserBase):
 
 class UserCreateInternal(UserBase):
     hashed_password: str
+    profile_image_url: str = "https://www.profileimageurl.com"
 
 
 class UserUpdate(BaseModel):

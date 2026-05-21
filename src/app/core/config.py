@@ -100,6 +100,54 @@ class FirstUserSettings(BaseSettings):
     ADMIN_PASSWORD: str = "!Ch4ng3Th1sP4ssW0rd!"
 
 
+class SSOSettings(BaseSettings):
+    SSO_ENABLED: bool = False
+    SSO_ENABLED_PROVIDERS: list[str] = []
+    SSO_CALLBACK_BASE_URL: str = "http://localhost:8000/api/v1"
+
+    SSO_GOOGLE_CLIENT_ID: str | None = None
+    SSO_GOOGLE_CLIENT_SECRET: SecretStr | None = None
+    SSO_MICROSOFT_CLIENT_ID: str | None = None
+    SSO_MICROSOFT_CLIENT_SECRET: SecretStr | None = None
+    SSO_FACEBOOK_CLIENT_ID: str | None = None
+    SSO_FACEBOOK_CLIENT_SECRET: SecretStr | None = None
+    SSO_SPOTIFY_CLIENT_ID: str | None = None
+    SSO_SPOTIFY_CLIENT_SECRET: SecretStr | None = None
+    SSO_FITBIT_CLIENT_ID: str | None = None
+    SSO_FITBIT_CLIENT_SECRET: SecretStr | None = None
+    SSO_GITHUB_CLIENT_ID: str | None = None
+    SSO_GITHUB_CLIENT_SECRET: SecretStr | None = None
+    SSO_NOTION_CLIENT_ID: str | None = None
+    SSO_NOTION_CLIENT_SECRET: SecretStr | None = None
+    SSO_TWITTER_CLIENT_ID: str | None = None
+    SSO_TWITTER_CLIENT_SECRET: SecretStr | None = None
+
+    SSO_KAKAO_CLIENT_ID: str | None = None
+    SSO_KAKAO_CLIENT_SECRET: SecretStr | None = None
+    SSO_NAVER_CLIENT_ID: str | None = None
+    SSO_NAVER_CLIENT_SECRET: SecretStr | None = None
+    SSO_GITLAB_CLIENT_ID: str | None = None
+    SSO_GITLAB_CLIENT_SECRET: SecretStr | None = None
+    SSO_LINE_CLIENT_ID: str | None = None
+    SSO_LINE_CLIENT_SECRET: SecretStr | None = None
+    SSO_LINKEDIN_CLIENT_ID: str | None = None
+    SSO_LINKEDIN_CLIENT_SECRET: SecretStr | None = None
+    SSO_YANDEX_CLIENT_ID: str | None = None
+    SSO_YANDEX_CLIENT_SECRET: SecretStr | None = None
+    SSO_SEZNAM_CLIENT_ID: str | None = None
+    SSO_SEZNAM_CLIENT_SECRET: SecretStr | None = None
+    SSO_DISCORD_CLIENT_ID: str | None = None
+    SSO_DISCORD_CLIENT_SECRET: SecretStr | None = None
+    SSO_BITBUCKET_CLIENT_ID: str | None = None
+    SSO_BITBUCKET_CLIENT_SECRET: SecretStr | None = None
+    SSO_SOUNDCLOUD_CLIENT_ID: str | None = None
+    SSO_SOUNDCLOUD_CLIENT_SECRET: SecretStr | None = None
+    SSO_APPLE_CLIENT_ID: str | None = None
+    SSO_APPLE_CLIENT_SECRET: SecretStr | None = None
+    SSO_TIDAL_CLIENT_ID: str | None = None
+    SSO_TIDAL_CLIENT_SECRET: SecretStr | None = None
+
+
 class TestSettings(BaseSettings):
     ...
 
@@ -181,6 +229,7 @@ class Settings(
     PostgresSettings,
     CryptSettings,
     FirstUserSettings,
+    SSOSettings,
     TestSettings,
     RedisCacheSettings,
     ClientSideCacheSettings,

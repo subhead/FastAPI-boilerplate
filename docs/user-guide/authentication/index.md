@@ -7,6 +7,7 @@ Learn how to implement secure authentication in your FastAPI application. The bo
 - **[JWT Tokens](jwt-tokens.md)** - Understand access and refresh token management
 - **[User Management](user-management.md)** - Handle registration, login, and user profiles
 - **[Permissions](permissions.md)** - Implement role-based access control and authorization
+- **[Single Sign-On](sso.md)** - Configure OAuth login for all supported providers
 
 ## Authentication Overview
 
@@ -135,6 +136,9 @@ Implement user registration, login, profile management, and administrative opera
 
 ### 3. **[Permissions](permissions.md)** - Access Control
 Set up role-based access control, resource ownership checking, and tier-based permissions.
+
+### 4. **[Single Sign-On](sso.md)** - OAuth Login
+Configure OAuth login for all supported providers with email-based account linking.
 
 ## Implementation Examples
 
